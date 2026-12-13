@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Forespørgslen om verifikationslevetid skal være positiv.",
+  "ender.csrf.purpose_invalid": "Anmodningen kunne ikke efterprøves for denne handling."
+}

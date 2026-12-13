@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Prašomos patikros trukmė turi būti teigiama.",
+  "ender.csrf.purpose_invalid": "Prašymų dėl šio veiksmo nebuvo galima patikrinti."
+}

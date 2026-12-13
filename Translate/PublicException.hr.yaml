@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Trajanje provjere zahtjeva mora biti pozitivno."
+ender.csrf.purpose_invalid: "Zahtjev se za tu akciju nije mogao provjeriti."

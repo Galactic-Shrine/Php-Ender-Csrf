@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Yêu cầu xác minh cuộc đời phải được tích cực."
+ender.csrf.purpose_invalid: "Không thể xác minh yêu cầu cho hành động này."

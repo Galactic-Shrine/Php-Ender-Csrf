@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Sjálfsvarða lífi þarf að vera jákvætt.</text>
+  <text key="ender.csrf.purpose_invalid">Þessar aðgerðir gætu ekki verið staðfest fyrir þessa aðgerða.</text>
+</translations>

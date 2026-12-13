@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">தேவை உறுதி வாழ்க்கை நேர்மறையான இருக்க வேண்டும்.</text>
+  <text key="ender.csrf.purpose_invalid">இந்த வழக்கு விசாரணைக்கு வர முடியவில்லை.</text>
+</translations>

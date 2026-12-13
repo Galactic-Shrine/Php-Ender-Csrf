@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "確認の寿命は肯定的でなければなりません。",
+  "ender.csrf.purpose_invalid": "このアクションで検証できません。"
+}

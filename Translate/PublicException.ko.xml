@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">요청 확인 수명은 긍정적이어야합니다.</text>
+  <text key="ender.csrf.purpose_invalid">요청은이 행동에 대해 확인 할 수 없습니다.</text>
+</translations>

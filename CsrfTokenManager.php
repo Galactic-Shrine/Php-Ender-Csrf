@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Csrf;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Closure;
 use GalacticShrine\Ender\Session\Session;
 use InvalidArgumentException;
@@ -25,7 +26,10 @@ final class CsrfTokenManager {
 
         if ($Lifetime < 1) {
 
-            throw new InvalidArgumentException('CSRF lifetime must be positive.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('CSRF lifetime must be positive.'),
+                'ender.csrf.lifetime_invalid',
+            );
         }
     }
 
@@ -66,7 +70,10 @@ final class CsrfTokenManager {
 
         if ($Purpose === '' || strlen($Purpose) > 256) {
 
-            throw new InvalidArgumentException('Invalid CSRF purpose.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid CSRF purpose.'),
+                'ender.csrf.purpose_invalid',
+            );
         }
 
         return '__ender.csrf.' . hash('sha256', $Purpose);

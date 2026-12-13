@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.csrf.lifetime_invalid" xml:space="preserve"><source>The request verification lifetime must be positive.</source><target>தேவை உறுதி வாழ்க்கை நேர்மறையான இருக்க வேண்டும்.</target></trans-unit>
+      <trans-unit id="ender.csrf.purpose_invalid" xml:space="preserve"><source>The request could not be verified for this action.</source><target>இந்த வழக்கு விசாரணைக்கு வர முடியவில்லை.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

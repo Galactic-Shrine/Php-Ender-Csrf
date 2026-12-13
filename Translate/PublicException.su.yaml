@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Panjang umur verifikasi permintaan kudu positif."
+ender.csrf.purpose_invalid: "Lalakinan ieu teu bisa diperiksa."

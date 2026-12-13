@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "A kérelem hitelesítési élettartamának pozitívnak kell lennie."
+ender.csrf.purpose_invalid: "A kérelmet erre az intézkedésre nem lehetett ellenőrizni."

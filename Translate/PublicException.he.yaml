@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "תקופת אימות הבקשה חייבת להיות חיובית."
+ender.csrf.purpose_invalid: "לא ניתן לאמת את הבקשה לפעולה זו."

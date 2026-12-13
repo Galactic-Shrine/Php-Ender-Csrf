@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Eskaeraren egiaztatze-bizitza positiboa izan behar da."
+ender.csrf.purpose_invalid: "Eskaera ezin izan da egiaztatu ekintza honetarako."

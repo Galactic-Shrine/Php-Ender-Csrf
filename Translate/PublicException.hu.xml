@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">A kérelem hitelesítési élettartamának pozitívnak kell lennie.</text>
+  <text key="ender.csrf.purpose_invalid">A kérelmet erre az intézkedésre nem lehetett ellenőrizni.</text>
+</translations>

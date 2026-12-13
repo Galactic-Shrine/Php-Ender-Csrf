@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="my" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.csrf.lifetime_invalid" xml:space="preserve"><source>The request verification lifetime must be positive.</source><target>အဆိုပါ request verification ကိုအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်းအတွင်း</target></trans-unit>
+      <trans-unit id="ender.csrf.purpose_invalid" xml:space="preserve"><source>The request could not be verified for this action.</source><target>ဒီလိုအပ်ချက်အလက်မှတ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်</target></trans-unit>
+    </body>
+  </file>
+</xliff>

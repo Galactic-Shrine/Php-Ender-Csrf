@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Η διάρκεια της επαλήθευσης πρέπει να είναι θετική.</text>
+  <text key="ender.csrf.purpose_invalid">Η αίτηση δεν ήταν δυνατόν να επαληθευτεί για την εν λόγω ενέργεια.</text>
+</translations>

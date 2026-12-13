@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "요청 확인 수명은 긍정적이어야합니다.",
+  "ender.csrf.purpose_invalid": "요청은이 행동에 대해 확인 할 수 없습니다."
+}

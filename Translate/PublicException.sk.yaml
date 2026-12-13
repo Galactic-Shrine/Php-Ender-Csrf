@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Overovacia životnosť žiadosti musí byť pozitívna."
+ender.csrf.purpose_invalid: "Žiadosť sa v súvislosti s týmto opatrením nemohla overiť."

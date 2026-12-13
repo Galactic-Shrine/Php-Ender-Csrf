@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Pyynnön todentamisen keston on oltava positiivinen.",
+  "ender.csrf.purpose_invalid": "Pyyntöä ei voitu todentaa tämän toimen osalta."
+}

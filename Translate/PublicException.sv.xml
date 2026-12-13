@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Begäran verifiering livslängd måste vara positiv.</text>
+  <text key="ender.csrf.purpose_invalid">Begäran kunde inte verifieras för denna åtgärd.</text>
+</translations>

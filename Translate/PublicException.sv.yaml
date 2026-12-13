@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Begäran verifiering livslängd måste vara positiv."
+ender.csrf.purpose_invalid: "Begäran kunde inte verifieras för denna åtgärd."

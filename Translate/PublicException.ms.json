@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Permintaan masa hidup verifikasi harus positif.",
+  "ender.csrf.purpose_invalid": "Permintaan tersebut tidak dapat diverifikasi untuk tindakan ini."
+}

@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Panjang siklus verifikasi permohonan kudu positif.",
+  "ender.csrf.purpose_invalid": "Panggilan iki ora bisa dikonfirmasi kanggo tindakan iki."
+}

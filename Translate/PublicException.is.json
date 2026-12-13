@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Sjálfsvarða lífi þarf að vera jákvætt.",
+  "ender.csrf.purpose_invalid": "Þessar aðgerðir gætu ekki verið staðfest fyrir þessa aðgerða."
+}

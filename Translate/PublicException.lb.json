@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "D'Verechtungsdauer muss positiv sinn.",
+  "ender.csrf.purpose_invalid": "D'Verlangung kann fir dës Aktioun nicht verifizéiert ginn."
+}

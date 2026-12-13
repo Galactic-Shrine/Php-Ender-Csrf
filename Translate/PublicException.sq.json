@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Kërkesa e verifikimit të jetës duhet të jetë pozitive.",
+  "ender.csrf.purpose_invalid": "Kërkesa nuk mund të verifikohet për këtë veprim."
+}

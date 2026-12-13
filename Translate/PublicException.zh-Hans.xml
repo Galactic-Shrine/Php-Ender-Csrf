@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">请求的核查寿命必须是正的。</text>
+  <text key="ender.csrf.purpose_invalid">此项请求无法核实。</text>
+</translations>

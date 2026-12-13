@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "O prazo de validade da verificação do pedido deve ser positivo.",
+  "ender.csrf.purpose_invalid": "A solicitação não pôde ser verificada para esta ação."
+}

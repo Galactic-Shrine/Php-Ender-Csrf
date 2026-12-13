@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "A verificación de vida debe ser positiva."
+ender.csrf.purpose_invalid: "A solicitude non puido ser comprobada para esta acción."

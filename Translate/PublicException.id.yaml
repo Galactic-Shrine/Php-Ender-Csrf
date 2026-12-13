@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Permintaan verifikasi seumur hidup harus positif."
+ender.csrf.purpose_invalid: "Permintaan tidak dapat diverifikasi untuk tindakan ini."

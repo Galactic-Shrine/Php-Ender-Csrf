@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">De levensduur fan verifyasje fan &#x27;e ferkeap moet posityf wees.</text>
+  <text key="ender.csrf.purpose_invalid">De begjin waard noch nei it ferwurkjen fan dizze aksje.</text>
+</translations>

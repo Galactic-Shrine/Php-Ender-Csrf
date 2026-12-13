@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "د درخواست تصدیق عمر باید مثبت دي.",
+  "ender.csrf.purpose_invalid": "د دې عمل لپاره د درخواست تصدیق نه شي."
+}

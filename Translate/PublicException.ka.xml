@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">გამოგზავნილია: 16 May 2018, 14:44 #517417 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.csrf.purpose_invalid">არასოდეს შეგიძლიათ გააკეთოთ მოთხოვნილება ამ პროცესში.</text>
+</translations>

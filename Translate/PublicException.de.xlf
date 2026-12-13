@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.csrf.lifetime_invalid" xml:space="preserve"><source>The request verification lifetime must be positive.</source><target>Die Lebensdauer der Anforderungsverifizierung muss positiv sein.</target></trans-unit>
+      <trans-unit id="ender.csrf.purpose_invalid" xml:space="preserve"><source>The request could not be verified for this action.</source><target>Der Antrag konnte für diese Maßnahme nicht überprüft werden.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

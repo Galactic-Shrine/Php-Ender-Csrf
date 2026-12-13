@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Ang kahilingang beripikasyon habang - buhay ay dapat na positibo.",
+  "ender.csrf.purpose_invalid": "Ang kahilingan ay hindi mapatutunayan sa pagkilos na ito."
+}

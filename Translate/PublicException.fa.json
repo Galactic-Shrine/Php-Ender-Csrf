@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "طول عمر تأیید درخواست باید مثبت باشد.",
+  "ender.csrf.purpose_invalid": "این درخواست را نمی توان برای این اقدام تایید کرد."
+}

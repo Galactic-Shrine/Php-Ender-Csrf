@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "De duur van de controle op het verzoek moet positief zijn."
+ender.csrf.purpose_invalid: "Het verzoek kon voor deze actie niet worden geverifieerd."

@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "请求的核查寿命必须是正的。"
+ender.csrf.purpose_invalid: "此项请求无法核实。"

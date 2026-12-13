@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Ny fangatahana fanamarinana fiainana dia tokony ho tsara.</text>
+  <text key="ender.csrf.purpose_invalid">Tsy azo antoka ny fangatahana ho an&#x27;ity dingana ity.</text>
+</translations>

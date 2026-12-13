@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Liv la nan vwayaj la bezwen yo dwe pozitif.</text>
+  <text key="ender.csrf.purpose_invalid">Li te pa ka verifike pou aksyon sa a.</text>
+</translations>

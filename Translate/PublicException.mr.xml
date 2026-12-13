@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">अनुरोध पुष्टिकरण आयुष्य सकारात्मक असू शकतो.</text>
+  <text key="ender.csrf.purpose_invalid">या कारवाईसाठी अनुरोध पुरेसे होऊ शकत नाही.</text>
+</translations>

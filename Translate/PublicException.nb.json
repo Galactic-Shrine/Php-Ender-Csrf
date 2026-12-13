@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Forespørselsverifiseringstiden må være positiv.",
+  "ender.csrf.purpose_invalid": "Forespørselen kunne ikke kontrolleres for denne handlingen."
+}

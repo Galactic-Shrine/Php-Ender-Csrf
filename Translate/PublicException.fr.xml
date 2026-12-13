@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">La durée de validité de la vérification des requêtes doit être positive.</text>
+  <text key="ender.csrf.purpose_invalid">La requête n’a pas pu être vérifiée pour cette action.</text>
+</translations>

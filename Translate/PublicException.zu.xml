@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Ukucaciswa kokufaka ukucaciswa kufuneka kuyinto iyatholakala.</text>
+  <text key="ender.csrf.purpose_invalid">Umthamo ungakufundiswa ku-akhawunti ngamanzi.</text>
+</translations>

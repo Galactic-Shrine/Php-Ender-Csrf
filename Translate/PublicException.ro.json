@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Durata de viață a verificării cererii trebuie să fie pozitivă.",
+  "ender.csrf.purpose_invalid": "Cererea nu a putut fi verificată pentru această acțiune."
+}

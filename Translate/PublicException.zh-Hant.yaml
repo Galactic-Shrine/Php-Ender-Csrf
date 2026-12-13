@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "要求的驗證活性必須是正的."
+ender.csrf.purpose_invalid: "此要求無法被驗證。"

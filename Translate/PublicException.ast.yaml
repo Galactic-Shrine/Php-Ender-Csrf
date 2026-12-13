@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "La duración de la verificación de la solicitud debe ser positiva."
+ender.csrf.purpose_invalid: "La demanda nun pudo ser verificada pa esta acción."

@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "La vida de verificació de sol·licituds ha de ser positiva.",
+  "ender.csrf.purpose_invalid": "No s' ha pogut verificar la petició per aquesta acció."
+}

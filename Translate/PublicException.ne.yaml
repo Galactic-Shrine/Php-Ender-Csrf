@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "अनुरोध पुष्टि जीवनकाल सकारात्मक हो ।"
+ender.csrf.purpose_invalid: "यसै प्रक्रियाको अनुरोध सत्यापित हुन सकेको छैन ।"

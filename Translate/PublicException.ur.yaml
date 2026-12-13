@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "زندگی کو دوبارہ بدلنے کی درخواست مثبت ہونی چاہئے ۔"
+ender.csrf.purpose_invalid: "اس عمل کے لیے درخواست منظور نہیں کی جا سکی۔"

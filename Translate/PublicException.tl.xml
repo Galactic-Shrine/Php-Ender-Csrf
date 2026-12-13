@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Ang kahilingang beripikasyon habang - buhay ay dapat na positibo.</text>
+  <text key="ender.csrf.purpose_invalid">Ang kahilingan ay hindi mapatutunayan sa pagkilos na ito.</text>
+</translations>

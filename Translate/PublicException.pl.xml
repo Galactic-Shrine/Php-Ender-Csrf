@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">Okres weryfikacji wniosku musi być pozytywny.</text>
+  <text key="ender.csrf.purpose_invalid">Wniosek nie mógł zostać zweryfikowany w odniesieniu do tego działania.</text>
+</translations>

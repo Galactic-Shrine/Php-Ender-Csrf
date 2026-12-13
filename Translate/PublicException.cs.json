@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Doba trvání ověření žádosti musí být kladná.",
+  "ender.csrf.purpose_invalid": "Žádost nemohla být pro toto opatření ověřena."
+}

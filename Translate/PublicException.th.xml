@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">การขอตรวจสอบอายุขัย ต้องเป็นบวก</text>
+  <text key="ender.csrf.purpose_invalid">ไม่สามารถตรวจสอบการร้องขอสําหรับการกระทํานี้ได้</text>
+</translations>

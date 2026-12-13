@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Okres weryfikacji wniosku musi być pozytywny.",
+  "ender.csrf.purpose_invalid": "Wniosek nie mógł zostać zweryfikowany w odniesieniu do tego działania."
+}

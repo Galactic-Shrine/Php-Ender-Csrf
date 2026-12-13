@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "La vida de verificacion de la demanda pòt èsser positiva."
+ender.csrf.purpose_invalid: "La peticion se pòt pas verificar per aquesta accion."

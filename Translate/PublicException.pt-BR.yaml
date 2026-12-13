@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "O tempo de verificação do pedido deve ser positivo."
+ender.csrf.purpose_invalid: "O pedido não pôde ser verificado para esta ação."

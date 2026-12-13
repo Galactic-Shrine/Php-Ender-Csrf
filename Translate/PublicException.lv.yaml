@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Pieprasījuma pārbaudes ilgumam jābūt pozitīvam."
+ender.csrf.purpose_invalid: "Pieprasījumu nevarēja pārbaudīt attiecībā uz šo darbību."

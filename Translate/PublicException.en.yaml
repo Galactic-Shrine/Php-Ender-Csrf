@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "The request verification lifetime must be positive."
+ender.csrf.purpose_invalid: "The request could not be verified for this action."

@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "La peto kiun la vivo devas esti pozitiva."
+ender.csrf.purpose_invalid: "La peto ne povus esti konfirmita por tiu ago."

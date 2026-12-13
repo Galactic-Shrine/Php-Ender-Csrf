@@ -1,0 +1,4 @@
+{
+  "ender.csrf.lifetime_invalid": "Življenjska doba preverjanja zahtevka mora biti pozitivna.",
+  "ender.csrf.purpose_invalid": "Zahteve za to dejanje ni bilo mogoče preveriti."
+}

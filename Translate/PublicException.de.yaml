@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "Die Lebensdauer der Anforderungsverifizierung muss positiv sein."
+ender.csrf.purpose_invalid: "Der Antrag konnte für diese Maßnahme nicht überprüft werden."

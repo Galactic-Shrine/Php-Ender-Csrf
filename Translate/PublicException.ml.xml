@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.csrf.lifetime_invalid">ആവശ്യം പരിശോധന ജീവിതം നല്ലതാണ്.</text>
+  <text key="ender.csrf.purpose_invalid">ഈ നടപടികള് ക്ക് ആവശ്യം പരിശോധിക്കാനാവില്ല.</text>
+</translations>

@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "İstek doğrulama süresi olumlu olmalıdır."
+ender.csrf.purpose_invalid: "İstek bu eylem için doğrulanamazdı."

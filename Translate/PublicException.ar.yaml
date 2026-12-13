@@ -1,0 +1,2 @@
+ender.csrf.lifetime_invalid: "ويجب أن تكون فترة التحقق المطلوبة إيجابية."
+ender.csrf.purpose_invalid: "ولا يمكن التحقق من هذا الطلب."
